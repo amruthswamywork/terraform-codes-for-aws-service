@@ -1,3 +1,5 @@
+
+#most of the content of this .gitignore file is based on the official Terraform .gitignore template from GitHub:
 # Terraform cache
 .terraform/
 

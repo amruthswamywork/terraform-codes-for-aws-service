@@ -1,0 +1,48 @@
+
+#most of the content of this .gitignore file is based on the official Terraform .gitignore template from GitHub:
+# Terraform cache
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+
+# Exclude terraform variable files containing secrets
+*.tfvars
+*.tfvars.json
+
+# Ignore override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# Terraform lock file (OPTIONAL)
+# Keep this if working in team environments
+# .terraform.lock.hcl
+
+# Sensitive files
+*.pem
+*.key
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Plan output files
+*.tfplan
+plan.out
